@@ -51,7 +51,7 @@ export function SignIn() {
     <main className={styles.page}>
       <div className={styles.panel}>
         <Logo />
-        <p className={styles.tagline}>Every customer, every deal.</p>
+        <p className={styles.tagline}>Deals, made easy.</p>
         <h1 className={styles.title}>Sign in</h1>
         <form className={styles.form} onSubmit={onSubmit} noValidate>
           <Field label="Email" htmlFor="sign-in-email" error={errors.email}>

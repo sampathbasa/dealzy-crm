@@ -35,7 +35,7 @@ describe('SignIn', () => {
   it('shows the brand, the fields and the note, with no other way in', () => {
     renderSignIn(() => ({ status: 400 }));
     expect(screen.getByText('Dealzy CRM')).toBeInTheDocument();
-    expect(screen.getByText('Every customer, every deal.')).toBeInTheDocument();
+    expect(screen.getByText('Deals, made easy.')).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Sign in' })).toBeInTheDocument();
     expect(screen.getByLabelText('Email')).toHaveAttribute('type', 'email');
     expect(screen.getByLabelText('Password')).toHaveAttribute('type', 'password');

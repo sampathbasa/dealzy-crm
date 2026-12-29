@@ -2,7 +2,7 @@
 
 Part of the Dealzy CRM spec. The index is in `docs/spec.md`. The page-level layout of the dashboard and the pipeline is in their own files, the sign-in screen and your menu are in `docs/specs/accounts.md`, and the search results are in `docs/specs/search.md`.
 
-The look follows the brand skill in `.kiro/skills/brand/SKILL.md`, which takes priority over general design guidance, and the chosen mockup, direction 2 "Stage colors" in `docs/mockups/2-stage-colors/` (section 2.12).
+The look follows the brand skill in `.kiro/skills/brand/SKILL.md`, which takes priority over general design guidance, and the chosen design direction, "Stage colors" (section 2.12).
 
 ## Decisions
 
@@ -22,7 +22,7 @@ The look follows the brand skill in `.kiro/skills/brand/SKILL.md`, which takes p
 **Fonts** (installed with Fontsource, decision 3)
 
 - Instrument Sans for headings and body. Page titles 28px semibold, section titles 18px semibold, body 14px, table text 14px, labels 12px.
-- Instrument Serif for the one line of tagline under the logo in the sidebar: "Every customer, every deal."
+- Instrument Serif for the one line of tagline under the logo in the sidebar: "Deals, made easy."
 - JetBrains Mono for money, percentages, counts, dates in tables and IDs. Numbers in tables are right-aligned.
 
 **Colors**
@@ -122,9 +122,9 @@ Light mode had a few pairs under 4.5:1 before dark mode was added, and R13.7 kee
 - Dialogs fit within the screen with a small margin and scroll inside themselves. Form fields stack in one column.
 - Touch targets are about 44px or taller, and form controls are 16px so iOS doesn't zoom when a field is focused.
 
-### 2.12 Chosen mockup
+### 2.12 Chosen design direction
 
-On 2026-12-09 the user chose direction 2, "Stage colors", from the three in `docs/mockups/`. Its screenshots, `docs/mockups/2-stage-colors/dashboard.png` and `pipeline.png`, are the reference for how the dashboard and the pipeline should look. Sections 2.1 and 2.3 have been updated to match it. The mockup is light mode only. Dark mode has no mockup; section 2.1 and the brand skill's dark surfaces define how it looks.
+On 2026-12-09 the user chose direction 2, "Stage colors", from three design mockups (removed from the repo on 2026-12-29; they carried the old app name). Sections 2.1 and 2.3 record how the dashboard and the pipeline should look. The mockup was light mode only; section 2.1 and the brand skill's dark surfaces define how dark mode looks.
 
 **Why:** the stage colors make the pipeline easy to read at a glance. Each stage has one color, and it's the same on the dashboard's band of blocks, in the funnel and in the board's column headers. A salesperson can see where the value sits without reading the labels.
 
@@ -140,4 +140,4 @@ On 2026-12-09 the user chose direction 2, "Stage colors", from the three in `doc
 - Direction 1, "Ledger", which followed the first draft of this spec.
 - Direction 3, "Today first", which had a dark follow-ups panel and a dense board.
 
-Both stay in `docs/mockups/` for reference. The mockups' sample figures are for illustration only. The app's figures come from its own sample data (section 1.7).
+The app's figures come from its own sample data (section 1.7).

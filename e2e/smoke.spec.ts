@@ -4,7 +4,7 @@ import { api, money } from './helpers';
 test('the dashboard shows figures and every section shows sample data', async ({ page, request }) => {
   await page.goto('/');
   await expect(page.getByRole('navigation', { name: 'Sections' })).toBeVisible();
-  await expect(page.getByText('Every customer, every deal.', { exact: true })).toBeVisible();
+  await expect(page.getByText('Deals, made easy.', { exact: true })).toBeVisible();
   const dashboard = await api(request, '/dashboard');
   await expect(page.getByTestId('open-pipeline')).toContainText(money(dashboard.open.value_cents));
 

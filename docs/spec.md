@@ -24,7 +24,7 @@ The detail is split by product area into `docs/specs/`. Section numbers (1.1 to 
 | Settings and deployment | `docs/specs/deployment.md` | Settings, migrations and the service on Render (1.11, R16.x), deployment (2.14). Decisions 22, 23 |
 | Sign-in and people | `docs/specs/accounts.md` | Signing in and out, who added and changed each record, your menu and initials (1.9, R14.x), the sign-in screen and menu layout (2.3), the who columns (2.6), the token on every route (2.7), checking sign-in and the test mode (2.13). Decisions 18 to 20 |
 | Search | `docs/specs/search.md` | The top bar's search (1.10, R15.x), its layout (2.3) and its route (2.7). Decision 21 |
-| Look | `docs/specs/look.md` | Look, colors and fonts (2.1), words (2.2), layout, including the top bar (2.3), the chosen mockup (2.12). Decisions 3, 4, 12 |
+| Look | `docs/specs/look.md` | Look, colors and fonts (2.1), words (2.2), layout, including the top bar (2.3), the chosen design direction (2.12). Decisions 3, 4, 12 |
 | Light and dark mode | `docs/specs/dark-mode.md` | The theme: Light, Dark and System (1.8, R13.x). Decisions 14 to 17 |
 | Shared data rules | `docs/specs/data.md` | General field rules (1.3), the delete dialog and transaction (1.5, R4.5), storage conventions (2.6) and API conventions (2.7) |
 | Tables | `docs/specs/tables.md` | What every table does (1.6, R5.x) |

@@ -182,5 +182,5 @@ test('at desktop width the sidebar layout is retained', async ({ page }) => {
   // The sidebar navigation sits at the left, near the top, not at the bottom.
   expect(box!.x).toBeLessThan(300);
   expect(box!.y).toBeLessThan(450);
-  await expect(page.getByText('Every customer, every deal.')).toBeVisible();
+  await expect(page.getByText('Deals, made easy.')).toBeVisible();
 });

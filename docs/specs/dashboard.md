@@ -31,7 +31,7 @@ Part of the Dealzy CRM spec. The index is in `docs/spec.md`.
 
 ### 2.3 Layout
 
-**Dashboard grid**, top to bottom, as in `docs/mockups/2-stage-colors/dashboard.png`:
+**Dashboard grid**, top to bottom:
 
 1. One wide panel. Open pipeline is the largest figure, 40px, with its deal count. Expected revenue sits beside it. Won this month and Follow-ups due ("4 / 6", overdue in Raspberry) are on the right. The pipeline-by-stage ribbon (R6.5) runs under them across the full width.
 2. Revenue won (half) beside the Sales funnel (half).

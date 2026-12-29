@@ -40,7 +40,7 @@ Part of the Dealzy CRM spec. The index is in `docs/spec.md`. Signing in and out,
 **Sign-in screen**
 
 - No sidebar and no top bar. A panel 400px wide sits in the middle of the page, in the mode's panel color.
-- From the top: the logo ring and "Dealzy CRM", the tagline "Every customer, every deal." in Instrument Serif, "Sign in" as a section title, the Email and Password fields, then the Sign in button, a primary button the full width of the panel. The note from R14.2 sits under it in secondary text.
+- From the top: the logo ring and "Dealzy CRM", the tagline "Deals, made easy." in Instrument Serif, "Sign in" as a section title, the Email and Password fields, then the Sign in button, a primary button the full width of the panel. The note from R14.2 sits under it in secondary text.
 - A wrong password or an unreachable service shows its message above the button, styled like an error message (section 2.1).
 - The screen follows the saved theme, like every other page.
 

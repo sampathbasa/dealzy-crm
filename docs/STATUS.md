@@ -37,7 +37,7 @@ The database's tables are brought up to date every time the backend starts (`bac
 
 - `docs/changes/mvp/intent.md` has been clarified through an interview. Deleting an organization is blocked while one of its contacts is the main contact on another organization's deal.
 - `docs/spec.md` describes the whole product as it stands today, following the brand skill. When a deal is won, the app offers to make its main contact a customer.
-- `docs/mockups/` has three design directions. The user chose direction 2, "Stage colors".
+- Three design directions were mocked up; the user chose direction 2, "Stage colors". The mockups were removed on 2026-12-29 because they carried the old app name.
 - `docs/changes/mvp/plan.md` has the build plan. Deleting an organization keeps an activity that links one of its contacts to another organization's deal on that deal, with no contact (spec concern 13).
 
 ## Build progress
@@ -51,7 +51,7 @@ The database's tables are brought up to date every time the backend starts (`bac
 - **Phase 6, pipeline board: done.** Drag and drop with the mouse and the keyboard, instant totals, one-at-a-time moves with reload on refusal, and the customer offer.
 - **Phase 7, tables, record pages and timelines: done.**
 - **Phase 8, dashboard: done.** Screenshots at 1440×900 and 1280×800 are saved by `e2e/screenshots.spec.ts` in `test-results/screenshots/`.
-- **Phase 9, sign-off: to do.** A person uses the app in Chrome through every section and action, checks each screen against the plan and the mockups, and notes here what was checked.
+- **Phase 9, sign-off: to do.** A person uses the app in Chrome through every section and action, checks each screen against the plan and the spec, and notes here what was checked.
 
 Tests: 136 backend, 115 frontend unit, and 26 end-to-end.
 
@@ -186,3 +186,7 @@ Harness note: measuring sideways page scroll with `documentElement.scrollWidth` 
 ## Ideas for later
 
 - Pipeline: the user didn't like the transition effect when a card is moved from one stage to another.
+
+## Dealzy rename follow-up (29 Dec 2026)
+
+The sidebar and sign-in tagline is now "Deals, made easy." (was "Every customer, every deal."), the README screenshots in `docs/changes/dark-mode/` were retaken with the new caption, and `docs/mockups/` was removed because its images carried the old app name. Spec references to the mockups were updated to match. Frontend unit tests pass (421).

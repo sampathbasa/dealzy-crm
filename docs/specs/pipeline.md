@@ -27,7 +27,7 @@ Part of the Dealzy CRM spec. The index is in `docs/spec.md`. Deals themselves ar
 
 ### 2.3 Layout
 
-**Pipeline board**, as in `docs/mockups/2-stage-colors/pipeline.png`:
+**Pipeline board**:
 
 - The header row has the page title, a small panel with the board's open value and expected revenue, the search box and Add deal.
 - Six columns: the four open ones share the width equally, and Won and Lost are a little narrower, so all six fit at 1280px. Below that, the board scrolls sideways. On a phone (820px wide and below) each column is most of the screen width with the next column peeking in, and the board snaps gently column by column, so one stage is read at a time. Cards carry a grip handle there: dragging by the grip (or sideways on the card) moves the card without selecting its text, the board auto-scrolls while dragging, and a hint says so.

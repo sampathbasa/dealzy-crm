@@ -16,7 +16,7 @@ export function Sidebar() {
   return (
     <aside className={styles.sidebar}>
       <Logo />
-      <p className={styles.tagline}>Every customer, every deal.</p>
+      <p className={styles.tagline}>Deals, made easy.</p>
       <nav aria-label="Sections">
         <ul className={styles.menu}>
           {LINKS.map(({ to, label, icon: Icon, end }) => (

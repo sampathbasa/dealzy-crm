@@ -1,6 +1,6 @@
 import { expect, test } from './fixtures';
 
-// For the eye check against docs/mockups/2-stage-colors and docs/spec.md 2.1, in both modes.
+// For the eye check against docs/spec.md 2.1, in both modes.
 // Saved in test-results/screenshots/.
 for (const mode of ['light', 'dark'] as const) {
   for (const size of [

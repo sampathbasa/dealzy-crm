@@ -33,4 +33,4 @@ Part of the Dealzy CRM spec. The index is in `docs/spec.md`.
 
 ### 2.11 Sign-off
 
-Passing tests is necessary but isn't enough. Before a change is called done, someone uses the app in Chrome as a salesperson would, through every section and action above, checks each screen by eye against this spec and the chosen mockup, and sees no console errors. That walk-through is done in light mode and again in dark mode, with dialogs, menus, messages, chart tooltips, the search results and a dragged card checked in both. It runs on the built app with `npm run build` and `npm start`, signed in against Supabase with a real account (R16.8).
+Passing tests is necessary but isn't enough. Before a change is called done, someone uses the app in Chrome as a salesperson would, through every section and action above, checks each screen by eye against this spec, and sees no console errors. That walk-through is done in light mode and again in dark mode, with dialogs, menus, messages, chart tooltips, the search results and a dragged card checked in both. It runs on the built app with `npm run build` and `npm start`, signed in against Supabase with a real account (R16.8).

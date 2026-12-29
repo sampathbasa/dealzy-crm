@@ -28,7 +28,7 @@ describe('Layout', () => {
     renderAt('/deals');
     expect(within(screen.getByRole('main')).getByText('Page for /deals')).toBeInTheDocument();
     expect(screen.getByText('Dealzy CRM')).toBeInTheDocument();
-    expect(screen.getByText('Every customer, every deal.')).toBeInTheDocument();
+    expect(screen.getByText('Deals, made easy.')).toBeInTheDocument();
   });
 
   it('links to every section', () => {

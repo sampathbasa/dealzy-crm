@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Declares both modes, so a phone browser's forced-dark doesn't darken
+         the light theme; the script below narrows it to the saved choice. -->
+    <meta name="color-scheme" content="light dark" />
+    <title>Dealzy CRM</title>
+    <script>
+      // Runs before any style or app code, so the saved choice never flashes the other mode (R13.3).
+      // Keep the key and values in step with src/lib/mode.ts.
+      try {
+        var choice = localStorage.getItem('dealzy-mode');
+        var dark =
+          choice === 'dark' ||
+          (choice === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) {
+          document.documentElement.dataset.mode = 'dark';
+          document.documentElement.style.colorScheme = 'dark';
+        }
+        if (choice === 'light' || choice === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = choice;
+        }
+      } catch {
+        // localStorage or matchMedia is blocked: stay in light mode.
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

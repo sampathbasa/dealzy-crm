@@ -1,0 +1,111 @@
+.sidebar {
+  position: sticky;
+  top: 16px;
+  align-self: start;
+  width: var(--sidebar-width);
+  height: calc(100vh - 32px);
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  margin: 16px 0 16px 16px;
+  padding: 24px 14px;
+  background: var(--panel);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-panel);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tagline {
+  margin: 6px 0 32px;
+  padding: 0 10px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.link:hover {
+  background: var(--hover);
+  text-decoration: none;
+}
+
+.active,
+.active:hover {
+  background: var(--sea-green);
+  color: var(--midnight);
+}
+
+@media (max-width: 820px) {
+  .sidebar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    top: auto;
+    z-index: 30;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    border-radius: 18px 18px 0 0;
+    /* Own compositor layer, so the fixed bar doesn't repaint/flicker in
+       Safari while the page scrolls under it. */
+    transform: translateZ(0);
+  }
+
+  .sidebar .logo,
+  .tagline {
+    display: none;
+  }
+
+  .menu {
+    flex-direction: row;
+    gap: 2px;
+  }
+
+  .menu li {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .link {
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    height: 56px;
+    padding: 0 2px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}
